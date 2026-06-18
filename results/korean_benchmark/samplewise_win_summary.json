@@ -1,0 +1,32 @@
+{
+  "urban_vs_others": [
+    {
+      "rival": "Baseline Siamese U-Net",
+      "urban_better_count": 382,
+      "urban_equal_count": 3,
+      "urban_worse_count": 114
+    },
+    {
+      "rival": "STANet-PAM",
+      "urban_better_count": 422,
+      "urban_equal_count": 2,
+      "urban_worse_count": 75
+    },
+    {
+      "rival": "BIT-R18",
+      "urban_better_count": 345,
+      "urban_equal_count": 4,
+      "urban_worse_count": 150
+    },
+    {
+      "rival": "ChangeFormer-MIT-B0",
+      "urban_better_count": 292,
+      "urban_equal_count": 9,
+      "urban_worse_count": 198
+    }
+  ],
+  "urban_best_samplewise_count": 223,
+  "urban_best_samplewise_rate": 0.4468937875751503,
+  "mean_delta_vs_best_other": -0.028979523195464745,
+  "median_delta_vs_best_other": -0.008274064364382772
+}

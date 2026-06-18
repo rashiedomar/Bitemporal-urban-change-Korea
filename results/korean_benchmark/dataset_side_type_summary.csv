@@ -1,0 +1,5 @@
+side_type,samples,changed_ratio_mean
+right_only,3900,0.0731
+mixed,535,0.1034
+left_only,439,0.0721
+none,126,0.0829

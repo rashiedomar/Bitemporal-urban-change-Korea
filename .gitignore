@@ -1,0 +1,38 @@
+# Datasets
+datasets/
+datasets_cd/
+
+# External dependencies
+external/
+
+# Training outputs
+results/logs/
+results/runs/
+*.log
+nohup.out
+
+# Checkpoints and weights
+*.pt
+*.pth
+*.ckpt
+*.tar
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local environments
+.env
+.venv/
+venv/
