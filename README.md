@@ -1,15 +1,17 @@
-# UrbanCDNet: Bitemporal Urban Change Korea
+# UrbanCDNet: Building Change Detection for Korean Cities
+
+**Paper:** [arXiv:2606.29781](https://arxiv.org/abs/2606.29781), Abdirashid Omar and Jonghyuk Park
 
 `UrbanCDNet` is a task-specific Siamese CNN for Korean urban building change detection from bi-temporal aerial imagery.
 
-This repository is the standalone public release for:
+This repository contains:
 
-- the corrected Korean `AIHub Urban Building Change` benchmark
-- a strong Siamese U-Net baseline
+- preparation scripts and documentation for the corrected Korean `AIHub Urban Building Change` benchmark
+- a Siamese U-Net baseline
 - `UrbanCDNet`
 - unified comparison against `STANet-PAM`, `BIT-R18`, and `ChangeFormer-MIT-B0`
 
-## Release Scope
+## Motivation
 
 Urban building change detection in this benchmark is dominated by three hard cases:
 
@@ -17,7 +19,7 @@ Urban building change detection in this benchmark is dominated by three hard cas
 - strong photometric mismatch across years
 - boundary-sensitive building footprints
 
-`UrbanCDNet` was designed around those failure modes instead of treating the task as a generic segmentation benchmark.
+`UrbanCDNet` was designed around those failure modes.
 
 ## Method Summary
 
@@ -122,6 +124,13 @@ This repository does not redistribute raw AIHub data, large checkpoints, or temp
 - benchmark tables
 - selected figures and analysis summaries
 
-## Status
+## Citation
 
-This repository is prepared as a standalone research release for `UrbanCDNet` and the Korean urban change benchmark.
+```bibtex
+@article{omar2026urbancdnet,
+  title   = {UrbanCDNet: Appearance-Robust and Boundary-Aware Bitemporal Change Detection for Korean Urban Building Monitoring},
+  author  = {Omar, Abdirashid and Park, Jonghyuk},
+  journal = {arXiv preprint arXiv:2606.29781},
+  year    = {2026}
+}
+```
